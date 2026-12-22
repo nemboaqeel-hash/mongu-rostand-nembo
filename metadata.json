@@ -1,0 +1,6 @@
+{
+  "name": "Portfolify - AI Personal Website & Portfolio Builder",
+  "description": "An AI-powered personal website and portfolio builder with live customizer, theme switching, project showcase, blog, resume, and Gemini AI bio & content generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
